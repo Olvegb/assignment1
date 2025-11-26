@@ -1,0 +1,9 @@
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/uninstall.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/bme_gazebo_sensors_uninstall.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/test.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/edit_cache.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/list_install_components.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/install.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/install/local.dir
+/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors/CMakeFiles/install/strip.dir

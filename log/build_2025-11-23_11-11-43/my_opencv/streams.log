@@ -1,0 +1,26 @@
+[0.017s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/my_opencv -- -j8 -l8
+[0.083s] [ 33%] Built target image_subscriber
+[0.084s] [ 66%] Built target it_modifier
+[0.087s] [100%] Built target it_subscriber
+[0.194s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/my_opencv -- -j8 -l8
+[0.195s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/my_opencv
+[0.205s] -- Install configuration: ""
+[0.205s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/my_opencv/image_subscriber
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/my_opencv/it_subscriber
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/my_opencv/it_modifier
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/ament_index/resource_index/package_run_dependencies/my_opencv
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/ament_index/resource_index/parent_prefix_path/my_opencv
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/environment/ament_prefix_path.sh
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/environment/ament_prefix_path.dsv
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/environment/path.sh
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/environment/path.dsv
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/local_setup.bash
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/local_setup.sh
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/local_setup.zsh
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/local_setup.dsv
+[0.206s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.dsv
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/ament_index/resource_index/packages/my_opencv
+[0.206s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/cmake/my_opencvConfig.cmake
+[0.207s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/cmake/my_opencvConfig-version.cmake
+[0.207s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.xml
+[0.219s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/my_opencv

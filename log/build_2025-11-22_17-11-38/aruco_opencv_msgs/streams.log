@@ -1,0 +1,298 @@
+[0.016s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/Desktop/Assignment1/src/ros_aruco_opencv/aruco_opencv_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs
+[0.178s] -- The C compiler identification is GNU 13.3.0
+[0.276s] -- The CXX compiler identification is GNU 13.3.0
+[0.288s] -- Detecting C compiler ABI info
+[0.354s] -- Detecting C compiler ABI info - done
+[0.360s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.360s] -- Detecting C compile features
+[0.360s] -- Detecting C compile features - done
+[0.365s] -- Detecting CXX compiler ABI info
+[0.424s] -- Detecting CXX compiler ABI info - done
+[0.429s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.429s] -- Detecting CXX compile features
+[0.429s] -- Detecting CXX compile features - done
+[0.445s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.533s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.628s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.636s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.688s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.727s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.730s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.756s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.089s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.344s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.684s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.689s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.752s] -- Found PythonExtra: /usr/bin/python3  
+[2.059s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.093s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.102s] -- Added test 'lint_cmake' to check CMake code style
+[2.104s] -- Configuring done (2.1s)
+[2.135s] -- Generating done (0.0s)
+[2.142s] -- Build files have been written to: /home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs
+[2.147s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/Desktop/Assignment1/src/ros_aruco_opencv/aruco_opencv_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs
+[2.148s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs -- -j8 -l8
+[2.172s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.176s] [  1%] Built target ament_cmake_python_copy_aruco_opencv_msgs
+[2.269s] running egg_info
+[2.269s] creating aruco_opencv_msgs.egg-info
+[2.277s] writing aruco_opencv_msgs.egg-info/PKG-INFO
+[2.277s] writing dependency_links to aruco_opencv_msgs.egg-info/dependency_links.txt
+[2.277s] writing top-level names to aruco_opencv_msgs.egg-info/top_level.txt
+[2.277s] writing manifest file 'aruco_opencv_msgs.egg-info/SOURCES.txt'
+[2.283s] [  1%] Built target aruco_opencv_msgs__rosidl_generator_type_description
+[2.288s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.293s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.299s] reading manifest file 'aruco_opencv_msgs.egg-info/SOURCES.txt'
+[2.300s] writing manifest file 'aruco_opencv_msgs.egg-info/SOURCES.txt'
+[2.319s] [  5%] Built target ament_cmake_python_build_aruco_opencv_msgs_egg
+[2.459s] [  5%] Built target aruco_opencv_msgs__cpp
+[2.491s] [ 11%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/board_pose__description.c.o[0m
+[2.491s] [ 11%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/board_pose__functions.c.o[0m
+[2.491s] [ 11%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/aruco_detection__functions.c.o[0m
+[2.492s] [ 12%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/aruco_detection__description.c.o[0m
+[2.493s] [ 14%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/board_pose__type_support.c.o[0m
+[2.493s] [ 16%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/marker_pose__description.c.o[0m
+[2.494s] [ 18%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/marker_pose__functions.c.o[0m
+[2.498s] [ 20%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.c.o[0m
+[2.530s] [ 22%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/marker_pose__type_support.c.o[0m
+[2.552s] [ 24%] [32m[1mLinking C shared library libaruco_opencv_msgs__rosidl_generator_c.so[0m
+[2.571s] [ 24%] Built target aruco_opencv_msgs__rosidl_generator_c
+[2.577s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.578s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.578s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.578s] [ 31%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.580s] [ 33%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.580s] [ 35%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.796s] [ 37%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.c.o[0m
+[2.798s] [ 38%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_opencv_msgs/msg/detail/board_pose__type_support.c.o[0m
+[2.798s] [ 40%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_opencv_msgs/msg/detail/marker_pose__type_support.c.o[0m
+[2.801s] [ 42%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_opencv_msgs/msg/aruco_detection__type_support.cpp.o[0m
+[2.806s] [ 44%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_opencv_msgs/msg/aruco_detection__type_support.cpp.o[0m
+[2.838s] [ 46%] [32m[1mLinking C shared library libaruco_opencv_msgs__rosidl_typesupport_introspection_c.so[0m
+[2.839s] [ 48%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_opencv_msgs/msg/board_pose__type_support.cpp.o[0m
+[2.845s] [ 50%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.cpp.o[0m
+[2.847s] [ 51%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_opencv_msgs/msg/detail/board_pose__type_support.cpp.o[0m
+[2.852s] [ 53%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_opencv_msgs/msg/detail/dds_fastrtps/aruco_detection__type_support.cpp.o[0m
+[2.853s] [ 55%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_opencv_msgs/msg/detail/aruco_detection__type_support_c.cpp.o[0m
+[2.859s] [ 57%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_opencv_msgs/msg/marker_pose__type_support.cpp.o[0m
+[2.863s] [ 57%] Built target aruco_opencv_msgs__rosidl_typesupport_introspection_c
+[2.870s] [ 59%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_opencv_msgs/msg/detail/dds_fastrtps/board_pose__type_support.cpp.o[0m
+[2.885s] [ 61%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_opencv_msgs/msg/board_pose__type_support.cpp.o[0m
+[2.912s] [ 62%] [32m[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_c.so[0m
+[2.965s] [ 62%] Built target aruco_opencv_msgs__rosidl_typesupport_c
+[2.970s] [ 64%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_opencv_msgs/msg/marker_pose__type_support.cpp.o[0m
+[3.556s] [ 66%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_opencv_msgs/msg/detail/board_pose__type_support_c.cpp.o[0m
+[3.656s] [ 68%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_opencv_msgs/msg/detail/dds_fastrtps/marker_pose__type_support.cpp.o[0m
+[3.671s] [ 70%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_opencv_msgs/msg/detail/marker_pose__type_support.cpp.o[0m
+[3.717s] [ 72%] [32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_opencv_msgs/msg/detail/marker_pose__type_support_c.cpp.o[0m
+[3.718s] [ 74%] [32m[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_cpp.so[0m
+[3.757s] [ 74%] Built target aruco_opencv_msgs__rosidl_typesupport_cpp
+[3.864s] [ 75%] [32m[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[3.908s] [ 75%] Built target aruco_opencv_msgs__rosidl_typesupport_introspection_cpp
+[3.940s] [ 77%] [32m[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.957s] [ 79%] [32m[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[3.981s] [ 79%] Built target aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp
+[3.996s] [ 79%] Built target aruco_opencv_msgs__rosidl_typesupport_fastrtps_c
+[4.007s] [ 79%] Built target aruco_opencv_msgs
+[4.016s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.217s] [ 81%] Built target aruco_opencv_msgs__py
+[4.226s] [ 83%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_opencv_msgs/msg/_aruco_detection_s.c.o[0m
+[4.227s] [ 87%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_opencv_msgs/msg/_marker_pose_s.c.o[0m
+[4.227s] [ 87%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_opencv_msgs/msg/_board_pose_s.c.o[0m
+[4.326s] [ 88%] [32m[1mLinking C shared library libaruco_opencv_msgs__rosidl_generator_py.so[0m
+[4.348s] [ 88%] Built target aruco_opencv_msgs__rosidl_generator_py
+[4.358s] [ 94%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.358s] [ 94%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[4.358s] [ 94%] [32mBuilding C object CMakeFiles/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.412s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.so[0m
+[4.412s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[4.412s] [100%] [32m[1mLinking C shared module rosidl_generator_py/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[4.429s] [100%] Built target aruco_opencv_msgs_s__rosidl_typesupport_introspection_c
+[4.429s] [100%] Built target aruco_opencv_msgs_s__rosidl_typesupport_c
+[4.429s] [100%] Built target aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c
+[4.438s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs -- -j8 -l8
+[4.446s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs
+[4.450s] -- Install configuration: ""
+[4.451s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/ament_index/resource_index/rosidl_interfaces/aruco_opencv_msgs
+[4.451s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/ArucoDetection.json
+[4.451s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/BoardPose.json
+[4.451s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/MarkerPose.json
+[4.451s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__functions.h
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__struct.h
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__description.c
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.c
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.h
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__type_support.c
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__description.c
+[4.452s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__type_support.c
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__description.c
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__struct.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__type_support.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__struct.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__functions.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__type_support.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__functions.c
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__functions.c
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__functions.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__functions.c
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_generator_c__visibility_control.h
+[4.453s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/board_pose.h
+[4.454s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/marker_pose.h
+[4.454s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/aruco_detection.h
+[4.454s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/library_path.sh
+[4.454s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/library_path.dsv
+[4.454s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_c.so
+[4.454s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_c.so" to ""
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_fastrtps_c.h
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_fastrtps_c.h
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_fastrtps_c.h
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_c.so
+[4.455s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.c
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__type_support.c
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_introspection_c.h
+[4.455s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__type_support.c
+[4.455s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_introspection_c.h
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_introspection_c.h
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_c.so
+[4.456s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_c.so" to ""
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_c.so
+[4.456s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_c.so" to ""
+[4.456s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs
+[4.456s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/aruco_detection.hpp
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/board_pose.hpp
+[4.456s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__struct.hpp
+[4.456s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__struct.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__traits.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__traits.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__struct.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__builder.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__builder.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__type_support.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__builder.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__traits.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__type_support.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/marker_pose.hpp
+[4.457s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.457s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs
+[4.458s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.458s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_fastrtps_cpp.hpp
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/dds_fastrtps
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.458s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.458s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs
+[4.458s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg
+[4.458s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail
+[4.458s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_introspection_cpp.hpp
+[4.459s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__type_support.cpp
+[4.459s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.cpp
+[4.459s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_introspection_cpp.hpp
+[4.459s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__type_support.cpp
+[4.459s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_introspection_cpp.hpp
+[4.459s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_cpp.so
+[4.459s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[4.460s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_cpp.so
+[4.460s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_cpp.so" to ""
+[4.460s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/pythonpath.sh
+[4.460s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/pythonpath.dsv
+[4.460s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs-6.0.2-py3.12.egg-info
+[4.460s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs-6.0.2-py3.12.egg-info/dependency_links.txt
+[4.460s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs-6.0.2-py3.12.egg-info/PKG-INFO
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs-6.0.2-py3.12.egg-info/top_level.txt
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs-6.0.2-py3.12.egg-info/SOURCES.txt
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.so
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_aruco_detection_s.c
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_board_pose.py
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_aruco_detection.py
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_board_pose_s.c
+[4.461s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_marker_pose.py
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/__init__.py
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_marker_pose_s.c
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_c.c
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/__init__.py
+[4.462s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.so
+[4.484s] Listing '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs'...
+[4.484s] Compiling '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/__init__.py'...
+[4.484s] Listing '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg'...
+[4.484s] Compiling '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/__init__.py'...
+[4.484s] Compiling '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_aruco_detection.py'...
+[4.484s] Compiling '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_board_pose.py'...
+[4.484s] Compiling '/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/msg/_marker_pose.py'...
+[4.488s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.488s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[4.488s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.so
+[4.488s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[4.488s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.so
+[4.488s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.so" to ""
+[4.488s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_py.so
+[4.489s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_py.so" to ""
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/ArucoDetection.idl
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/BoardPose.idl
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/MarkerPose.idl
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/ArucoDetection.msg
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/BoardPose.msg
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/MarkerPose.msg
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/ament_index/resource_index/package_run_dependencies/aruco_opencv_msgs
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/ament_index/resource_index/parent_prefix_path/aruco_opencv_msgs
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/ament_prefix_path.sh
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/ament_prefix_path.dsv
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/path.sh
+[4.489s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/path.dsv
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.bash
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.sh
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.zsh
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.dsv
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.dsv
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/ament_index/resource_index/packages/aruco_opencv_msgs
+[4.490s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_cExport.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cExport.cmake
+[4.491s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_cppExport.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cppExport.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_pyExport.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.492s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/rosidl_cmake-extras.cmake
+[4.493s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.493s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.493s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.493s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.493s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.494s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.494s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgsConfig.cmake
+[4.494s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgsConfig-version.cmake
+[4.494s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.xml
+[4.495s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs

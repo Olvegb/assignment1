@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "aruco_opencv_msgs__py",
+		"source" : "/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs/aruco_opencv_msgs__py"
+	}
+}

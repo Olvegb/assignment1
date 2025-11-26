@@ -1,0 +1,26 @@
+[0.473s] Invoking command in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py': PYTHONPATH=/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_opencv_py build --build-base /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build install --record /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log --single-version-externally-managed install_data
+[0.586s] running egg_info
+[0.593s] writing ../../build/my_opencv_py/my_opencv_py.egg-info/PKG-INFO
+[0.593s] writing dependency_links to ../../build/my_opencv_py/my_opencv_py.egg-info/dependency_links.txt
+[0.593s] writing entry points to ../../build/my_opencv_py/my_opencv_py.egg-info/entry_points.txt
+[0.593s] writing requirements to ../../build/my_opencv_py/my_opencv_py.egg-info/requires.txt
+[0.593s] writing top-level names to ../../build/my_opencv_py/my_opencv_py.egg-info/top_level.txt
+[0.608s] reading manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+[0.608s] writing manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+[0.608s] running build
+[0.608s] running build_py
+[0.608s] copying my_opencv_py/assignment1_tag_tracker.py -> /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+[0.608s] running install
+[0.612s] running install_lib
+[0.619s] copying /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py/assignment1_tag_tracker.py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+[0.621s] byte-compiling /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py/assignment1_tag_tracker.py to assignment1_tag_tracker.cpython-312.pyc
+[0.622s] running install_data
+[0.622s] running install_egg_info
+[0.630s] removing '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py-0.0.0-py3.12.egg-info' (and everything under it)
+[0.630s] Copying ../../build/my_opencv_py/my_opencv_py.egg-info to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py-0.0.0-py3.12.egg-info
+[0.631s] running install_scripts
+[0.686s] Installing ball_tracker script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+[0.686s] Installing compressed_image_modifier script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+[0.686s] Installing image_modifier script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+[0.686s] writing list of installed files to '/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log'
+[0.699s] Invoked command in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py' returned '0': PYTHONPATH=/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_opencv_py build --build-base /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build install --record /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log --single-version-externally-managed install_data

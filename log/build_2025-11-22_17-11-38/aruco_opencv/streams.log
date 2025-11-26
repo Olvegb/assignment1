@@ -1,0 +1,92 @@
+[0.008s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv': AMENT_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:/home/ubuntu/Desktop/Assignment1/install/my_opencv:/home/ubuntu/Desktop/Assignment1/install/erl1:/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy LD_LIBRARY_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/Desktop/Assignment1/src/ros_aruco_opencv/aruco_opencv -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv
+[0.040s] -- The C compiler identification is GNU 13.3.0
+[0.071s] -- The CXX compiler identification is GNU 13.3.0
+[0.078s] -- Detecting C compiler ABI info
+[0.120s] -- Detecting C compiler ABI info - done
+[0.125s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.126s] -- Detecting C compile features
+[0.126s] -- Detecting C compile features - done
+[0.131s] -- Detecting CXX compiler ABI info
+[0.187s] -- Detecting CXX compiler ABI info - done
+[0.193s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.193s] -- Detecting CXX compile features
+[0.193s] -- Detecting CXX compile features - done
+[0.197s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.273s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.348s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.381s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.390s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.401s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.412s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.469s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.473s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.534s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.547s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.559s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.611s] -- Found rclcpp_components: 28.1.12 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[0.643s] -- Found rclcpp_lifecycle: 28.1.12 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[0.667s] -- Found aruco_opencv_msgs: 6.0.2 (/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake)
+[0.696s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[0.724s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[0.806s] -- Found tf2_geometry_msgs: 0.36.14 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.825s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.826s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.826s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.830s] -- Found image_transport: 5.1.7 (/opt/ros/jazzy/share/image_transport/cmake)
+[0.839s] -- Found OpenCV: /usr (found suitable version "4.6.0", minimum required is "4.6.0") found components: aruco 
+[0.844s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.905s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.906s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.906s] -- Configured cpplint exclude dirs and/or files: 
+[0.906s] -- Added test 'lint_cmake' to check CMake code style
+[0.907s] -- Added test 'uncrustify' to check C / C++ code style
+[0.907s] -- Configured uncrustify additional arguments: 
+[0.908s] -- Added test 'xmllint' to check XML markup files
+[0.909s] -- Configuring done (0.9s)
+[0.925s] -- Generating done (0.0s)
+[0.930s] -- Build files have been written to: /home/ubuntu/Desktop/Assignment1/build/aruco_opencv
+[0.936s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:/home/ubuntu/Desktop/Assignment1/install/my_opencv:/home/ubuntu/Desktop/Assignment1/install/erl1:/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy LD_LIBRARY_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/ubuntu/Desktop/Assignment1/src/ros_aruco_opencv/aruco_opencv -DCMAKE_INSTALL_PREFIX=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv
+[0.937s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv': AMENT_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:/home/ubuntu/Desktop/Assignment1/install/my_opencv:/home/ubuntu/Desktop/Assignment1/install/erl1:/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy LD_LIBRARY_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/aruco_opencv -- -j8 -l8
+[0.965s] [ 14%] [32mBuilding CXX object CMakeFiles/aruco_tracker.dir/rclcpp_components/node_main_aruco_tracker.cpp.o[0m
+[0.965s] [ 28%] [32mBuilding CXX object CMakeFiles/aruco_tracker_autostart.dir/rclcpp_components/node_main_aruco_tracker_autostart.cpp.o[0m
+[0.965s] [ 57%] [32mBuilding CXX object CMakeFiles/aruco_opencv.dir/src/utils.cpp.o[0m
+[0.965s] [ 57%] [32mBuilding CXX object CMakeFiles/aruco_opencv.dir/src/aruco_tracker.cpp.o[0m
+[4.773s] [ 85%] [32m[1mLinking CXX executable aruco_tracker_autostart[0m
+[4.773s] [ 85%] [32m[1mLinking CXX executable aruco_tracker[0m
+[4.994s] [ 85%] Built target aruco_tracker_autostart
+[4.995s] [ 85%] Built target aruco_tracker
+[15.557s] [100%] [32m[1mLinking CXX shared library libaruco_opencv.so[0m
+[16.033s] [100%] Built target aruco_opencv
+[16.049s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:/home/ubuntu/Desktop/Assignment1/install/my_opencv:/home/ubuntu/Desktop/Assignment1/install/erl1:/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy LD_LIBRARY_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/aruco_opencv -- -j8 -l8
+[16.054s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv': AMENT_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:/home/ubuntu/Desktop/Assignment1/install/my_opencv:/home/ubuntu/Desktop/Assignment1/install/erl1:/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy LD_LIBRARY_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/aruco_opencv
+[16.058s] -- Install configuration: ""
+[16.059s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/aruco_tracker
+[16.059s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/aruco_tracker" to ""
+[16.060s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/aruco_tracker_autostart
+[16.060s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/aruco_tracker_autostart" to ""
+[16.060s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/libaruco_opencv.so
+[16.069s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/libaruco_opencv.so" to ""
+[16.069s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/config
+[16.070s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/config/aruco_tracker.yaml
+[16.070s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/config/board_descriptions.yaml
+[16.070s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/launch
+[16.071s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/launch/aruco_tracker.launch.xml
+[16.071s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/create_board
+[16.071s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/create_marker
+[16.071s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/package_run_dependencies/aruco_opencv
+[16.072s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/parent_prefix_path/aruco_opencv
+[16.072s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/ament_prefix_path.sh
+[16.072s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/ament_prefix_path.dsv
+[16.072s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/path.sh
+[16.073s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/path.dsv
+[16.073s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.bash
+[16.073s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.sh
+[16.073s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.zsh
+[16.073s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.dsv
+[16.073s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/package.dsv
+[16.074s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/packages/aruco_opencv
+[16.074s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/rclcpp_components/aruco_opencv
+[16.074s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/cmake/aruco_opencvConfig.cmake
+[16.074s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/cmake/aruco_opencvConfig-version.cmake
+[16.074s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/package.xml
+[16.075s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/aruco_opencv' returned '0': AMENT_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs:/home/ubuntu/Desktop/Assignment1/install/my_opencv:/home/ubuntu/Desktop/Assignment1/install/erl1:/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy LD_LIBRARY_PATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ubuntu/Desktop/Assignment1/install/aruco_opencv_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/aruco_opencv

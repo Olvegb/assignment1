@@ -1,0 +1,45 @@
+[0.462s] Invoking command in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py': PYTHONPATH=/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_opencv_py build --build-base /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build install --record /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log --single-version-externally-managed install_data
+[0.579s] running egg_info
+[0.579s] creating ../../build/my_opencv_py/my_opencv_py.egg-info
+[0.587s] writing ../../build/my_opencv_py/my_opencv_py.egg-info/PKG-INFO
+[0.587s] writing dependency_links to ../../build/my_opencv_py/my_opencv_py.egg-info/dependency_links.txt
+[0.587s] writing entry points to ../../build/my_opencv_py/my_opencv_py.egg-info/entry_points.txt
+[0.587s] writing requirements to ../../build/my_opencv_py/my_opencv_py.egg-info/requires.txt
+[0.588s] writing top-level names to ../../build/my_opencv_py/my_opencv_py.egg-info/top_level.txt
+[0.588s] writing manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+[0.604s] reading manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+[0.604s] writing manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+[0.604s] running build
+[0.605s] running build_py
+[0.605s] creating /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build
+[0.605s] creating /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib
+[0.605s] creating /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+[0.605s] copying my_opencv_py/modifier_compr.py -> /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+[0.605s] copying my_opencv_py/modifier.py -> /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+[0.605s] copying my_opencv_py/example_ball.py -> /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+[0.606s] copying my_opencv_py/__init__.py -> /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+[0.606s] running install
+[0.610s] running install_lib
+[0.618s] creating /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+[0.619s] copying /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py/modifier_compr.py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+[0.619s] copying /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py/modifier.py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+[0.619s] copying /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py/example_ball.py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+[0.619s] copying /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py/__init__.py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+[0.619s] byte-compiling /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py/modifier_compr.py to modifier_compr.cpython-312.pyc
+[0.619s] byte-compiling /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py/modifier.py to modifier.cpython-312.pyc
+[0.620s] byte-compiling /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py/example_ball.py to example_ball.cpython-312.pyc
+[0.620s] byte-compiling /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py/__init__.py to __init__.cpython-312.pyc
+[0.621s] running install_data
+[0.621s] creating /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/ament_index
+[0.621s] creating /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/ament_index/resource_index
+[0.621s] creating /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/ament_index/resource_index/packages
+[0.621s] copying resource/my_opencv_py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/ament_index/resource_index/packages
+[0.621s] copying package.xml -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py
+[0.621s] running install_egg_info
+[0.630s] Copying ../../build/my_opencv_py/my_opencv_py.egg-info to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py-0.0.0-py3.12.egg-info
+[0.631s] running install_scripts
+[0.696s] Installing ball_tracker script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+[0.696s] Installing compressed_image_modifier script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+[0.696s] Installing image_modifier script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+[0.696s] writing list of installed files to '/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log'
+[0.712s] Invoked command in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py' returned '0': PYTHONPATH=/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_opencv_py build --build-base /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build install --record /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log --single-version-externally-managed install_data

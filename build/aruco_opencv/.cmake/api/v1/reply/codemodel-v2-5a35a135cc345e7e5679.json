@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-e0c0f17e86b1ee71c5c5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "aruco_opencv",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv-2b9455817eb92c269f5c.json",
+					"name" : "aruco_opencv",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_uninstall-b4a2127548c1572f3b6f.json",
+					"name" : "aruco_opencv_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_tracker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_tracker-dabf026cc1f7d4b37940.json",
+					"name" : "aruco_tracker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_tracker_autostart::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_tracker_autostart-80e6fb766eda271f7c32.json",
+					"name" : "aruco_tracker_autostart",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6b31194ee8164801e888.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/Desktop/Assignment1/build/aruco_opencv",
+		"source" : "/home/ubuntu/Desktop/Assignment1/src/ros_aruco_opencv/aruco_opencv"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

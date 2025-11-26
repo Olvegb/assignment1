@@ -1,0 +1,36 @@
+[0.040s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/erl1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/erl1 -- -j8 -l8
+[0.300s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/erl1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/erl1 -- -j8 -l8
+[0.301s] Invoking command in '/home/ubuntu/Desktop/Assignment1/build/erl1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/erl1
+[0.308s] -- Install configuration: ""
+[0.308s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/launch
+[0.310s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/launch/spawn_robot.launch.py
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/launch/rviz_launch.py
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/launch/my_launch.py
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/worlds
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/worlds/empty.sdf
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/worlds/my_world.sdf
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/rviz
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/rviz/urdf.rviz
+[0.311s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/urdf
+[0.313s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/urdf/erl1.gazebo
+[0.319s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/urdf/erl1.urdf
+[0.319s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/meshes
+[0.320s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/meshes/wheel.dae
+[0.320s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/meshes/lidar.dae
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/meshes/mogi_bot.dae
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/ament_index/resource_index/package_run_dependencies/erl1
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/ament_index/resource_index/parent_prefix_path/erl1
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/environment/ament_prefix_path.sh
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/environment/ament_prefix_path.dsv
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/environment/path.sh
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/environment/path.dsv
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/local_setup.bash
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/local_setup.sh
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/local_setup.zsh
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/local_setup.dsv
+[0.321s] -- Installing: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.dsv
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/ament_index/resource_index/packages/erl1
+[0.321s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/cmake/erl1Config.cmake
+[0.322s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/cmake/erl1Config-version.cmake
+[0.327s] -- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.xml
+[0.352s] Invoked command in '/home/ubuntu/Desktop/Assignment1/build/erl1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/erl1

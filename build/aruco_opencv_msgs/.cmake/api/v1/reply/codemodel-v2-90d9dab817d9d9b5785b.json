@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-7bae9f83ccb2b113d485.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "aruco_opencv_msgs__py",
+					"jsonFile" : "directory-aruco_opencv_msgs__py-28a351f68dfdd3f58997.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs/aruco_opencv_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "aruco_opencv_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_aruco_opencv_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_aruco_opencv_msgs_egg-97bb3befec147778d383.json",
+					"name" : "ament_cmake_python_build_aruco_opencv_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_aruco_opencv_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_aruco_opencv_msgs-e998549eee61d55d7a52.json",
+					"name" : "ament_cmake_python_copy_aruco_opencv_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs-762f6cbf229f16cd2d1d.json",
+					"name" : "aruco_opencv_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__cpp-3cf53ed3681e57930961.json",
+					"name" : "aruco_opencv_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "aruco_opencv_msgs__py::@9e37e6836c1f5e92d842",
+					"jsonFile" : "target-aruco_opencv_msgs__py-c689e67f06a8af88d712.json",
+					"name" : "aruco_opencv_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_generator_c-1a1c8631f87368c06fad.json",
+					"name" : "aruco_opencv_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_generator_py-c2abd03f717af5c9901e.json",
+					"name" : "aruco_opencv_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_generator_type_description-e089930a0c1aae5ef6cc.json",
+					"name" : "aruco_opencv_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_typesupport_c-d28209e2b1d7cc0b275b.json",
+					"name" : "aruco_opencv_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_typesupport_cpp-5f44205559b07d8e50a8.json",
+					"name" : "aruco_opencv_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_typesupport_fastrtps_c-925850fff262437aab6b.json",
+					"name" : "aruco_opencv_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp-56f708a490f60bae221e.json",
+					"name" : "aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_typesupport_introspection_c-d3e73815791329427751.json",
+					"name" : "aruco_opencv_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs__rosidl_typesupport_introspection_cpp-76aa51c960b1b03dadd5.json",
+					"name" : "aruco_opencv_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs_s__rosidl_typesupport_c-7123bf2a9bf63101cdc3.json",
+					"name" : "aruco_opencv_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c-ce39aea413709acdb393.json",
+					"name" : "aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs_s__rosidl_typesupport_introspection_c-4acd16c795898a133b69.json",
+					"name" : "aruco_opencv_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aruco_opencv_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aruco_opencv_msgs_uninstall-4729b9722d2b3431f7ad.json",
+					"name" : "aruco_opencv_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0969868e5f25d4fbf1bc.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/Desktop/Assignment1/build/aruco_opencv_msgs",
+		"source" : "/home/ubuntu/Desktop/Assignment1/src/ros_aruco_opencv/aruco_opencv_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

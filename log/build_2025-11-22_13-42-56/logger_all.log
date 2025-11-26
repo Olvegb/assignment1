@@ -1,0 +1,472 @@
+[0.064s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.064s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffbd547bf0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffbd613f80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffbd613f80>>)
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.095s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.095s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ubuntu/Desktop/Assignment1'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.095s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.112s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extensions ['ignore', 'ignore_ament_install']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'ignore'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'ignore_ament_install'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extensions ['colcon_pkg']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'colcon_pkg'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extensions ['colcon_meta']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'colcon_meta'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extensions ['ros']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'ros'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extensions ['cmake', 'python']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'cmake'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'python'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extensions ['python_setup_py']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco) by extension 'python_setup_py'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extensions ['ignore', 'ignore_ament_install']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'ignore'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'ignore_ament_install'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extensions ['colcon_pkg']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'colcon_pkg'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extensions ['colcon_meta']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'colcon_meta'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extensions ['ros']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'ros'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extensions ['cmake', 'python']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'cmake'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'python'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extensions ['python_setup_py']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world) by extension 'python_setup_py'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extensions ['ignore', 'ignore_ament_install']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'ignore'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'ignore_ament_install'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extensions ['colcon_pkg']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'colcon_pkg'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extensions ['colcon_meta']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'colcon_meta'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extensions ['ros']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'ros'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extensions ['cmake', 'python']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'cmake'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'python'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extensions ['python_setup_py']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box) by extension 'python_setup_py'
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extensions ['ignore', 'ignore_ament_install']
+[0.113s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'ignore'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'ignore_ament_install'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extensions ['colcon_pkg']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'colcon_pkg'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extensions ['colcon_meta']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'colcon_meta'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extensions ['ros']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'ros'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extensions ['cmake', 'python']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'cmake'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'python'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extensions ['python_setup_py']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials) by extension 'python_setup_py'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extensions ['ignore', 'ignore_ament_install']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'ignore'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'ignore_ament_install'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extensions ['colcon_pkg']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'colcon_pkg'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extensions ['colcon_meta']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'colcon_meta'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extensions ['ros']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'ros'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extensions ['cmake', 'python']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'cmake'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'python'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extensions ['python_setup_py']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/aruco_box/materials/textures) by extension 'python_setup_py'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extensions ['ignore', 'ignore_ament_install']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'ignore'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'ignore_ament_install'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extensions ['colcon_pkg']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'colcon_pkg'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extensions ['colcon_meta']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'colcon_meta'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extensions ['ros']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'ros'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extensions ['cmake', 'python']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'cmake'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'python'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extensions ['python_setup_py']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box) by extension 'python_setup_py'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extensions ['ignore', 'ignore_ament_install']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'ignore'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'ignore_ament_install'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extensions ['colcon_pkg']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'colcon_pkg'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extensions ['colcon_meta']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'colcon_meta'
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extensions ['ros']
+[0.114s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'ros'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extensions ['cmake', 'python']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'cmake'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'python'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extensions ['python_setup_py']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/doc) by extension 'python_setup_py'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extensions ['ignore', 'ignore_ament_install']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'ignore'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'ignore_ament_install'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extensions ['colcon_pkg']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'colcon_pkg'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extensions ['colcon_meta']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'colcon_meta'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extensions ['ros']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'ros'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extensions ['cmake', 'python']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'cmake'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'python'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extensions ['python_setup_py']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src) by extension 'python_setup_py'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extensions ['ignore', 'ignore_ament_install']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'ignore'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'ignore_ament_install'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extensions ['colcon_pkg']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'colcon_pkg'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extensions ['colcon_meta']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'colcon_meta'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extensions ['ros']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'ros'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extensions ['cmake', 'python']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'cmake'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'python'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extensions ['python_setup_py']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/gz-world/gazebo_aruco_box/src/marker) by extension 'python_setup_py'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extensions ['ignore', 'ignore_ament_install']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'ignore'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'ignore_ament_install'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extensions ['colcon_pkg']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'colcon_pkg'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extensions ['colcon_meta']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'colcon_meta'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extensions ['ros']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'ros'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extensions ['cmake', 'python']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'cmake'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'python'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extensions ['python_setup_py']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(ros2-gazebo-aruco/images) by extension 'python_setup_py'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extension 'ignore_ament_install'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extensions ['colcon_pkg']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extension 'colcon_pkg'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extensions ['colcon_meta']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extension 'colcon_meta'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extensions ['ros']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1) by extension 'ros'
+[0.118s] DEBUG:colcon.colcon_core.package_identification:Package 'src/erl1' with type 'ros.ament_cmake' and name 'erl1'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extensions ['ignore', 'ignore_ament_install']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'ignore'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'ignore_ament_install'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extensions ['colcon_pkg']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'colcon_pkg'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extensions ['colcon_meta']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'colcon_meta'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extensions ['ros']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'ros'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extensions ['cmake', 'python']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'cmake'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'python'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extensions ['python_setup_py']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors) by extension 'python_setup_py'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extensions ['ignore', 'ignore_ament_install']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extension 'ignore'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extension 'ignore_ament_install'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extensions ['colcon_pkg']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extension 'colcon_pkg'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extensions ['colcon_meta']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extension 'colcon_meta'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extensions ['ros']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/erl1_sensors/bme_gazebo_sensors) by extension 'ros'
+[0.119s] DEBUG:colcon.colcon_core.package_identification:Package 'src/erl1_sensors/bme_gazebo_sensors' with type 'ros.ament_cmake' and name 'bme_gazebo_sensors'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extension 'ignore'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extension 'ignore_ament_install'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extensions ['colcon_pkg']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extension 'colcon_pkg'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extensions ['colcon_meta']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extension 'colcon_meta'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extensions ['ros']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv) by extension 'ros'
+[0.119s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_opencv' with type 'ros.ament_cmake' and name 'my_opencv'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extensions ['ignore', 'ignore_ament_install']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extension 'ignore'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extension 'ignore_ament_install'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extensions ['colcon_pkg']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extension 'colcon_pkg'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extensions ['colcon_meta']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extension 'colcon_meta'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extensions ['ros']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_opencv_py) by extension 'ros'
+[0.119s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_opencv_py' with type 'ros.ament_python' and name 'my_opencv_py'
+[0.120s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.120s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.120s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.120s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.120s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.130s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/Desktop/Assignment1/install/ros2_python_extension' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.131s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.131s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ubuntu/Desktop/Assignment1/install/ros2_python_extension' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.131s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/ubuntu/Desktop/Assignment1/install
+[0.132s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 321 installed packages in /opt/ros/jazzy
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'cmake_target' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'cmake_clean_cache' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'cmake_clean_first' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'cmake_force_configure' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'ament_cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'catkin_cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'bme_gazebo_sensors' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.158s] DEBUG:colcon.colcon_core.verb:Building package 'bme_gazebo_sensors' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors', 'merge_install': False, 'path': '/home/ubuntu/Desktop/Assignment1/src/erl1_sensors/bme_gazebo_sensors', 'symlink_install': False, 'test_result_base': None}
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'cmake_target' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'cmake_clean_cache' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'cmake_clean_first' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'cmake_force_configure' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'ament_cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'catkin_cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'erl1' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.158s] DEBUG:colcon.colcon_core.verb:Building package 'erl1' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/Desktop/Assignment1/build/erl1', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/Desktop/Assignment1/install/erl1', 'merge_install': False, 'path': '/home/ubuntu/Desktop/Assignment1/src/erl1', 'symlink_install': False, 'test_result_base': None}
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'cmake_target' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'cmake_clean_cache' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'cmake_clean_first' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'cmake_force_configure' from command line to 'False'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'ament_cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'catkin_cmake_args' from command line to 'None'
+[0.158s] Level 5:colcon.colcon_core.verb:set package 'my_opencv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.158s] DEBUG:colcon.colcon_core.verb:Building package 'my_opencv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/Desktop/Assignment1/build/my_opencv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/Desktop/Assignment1/install/my_opencv', 'merge_install': False, 'path': '/home/ubuntu/Desktop/Assignment1/src/my_opencv', 'symlink_install': False, 'test_result_base': None}
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'cmake_args' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'cmake_target' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.159s] Level 5:colcon.colcon_core.verb:set package 'my_opencv_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.159s] DEBUG:colcon.colcon_core.verb:Building package 'my_opencv_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/Desktop/Assignment1/build/my_opencv_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py', 'merge_install': False, 'path': '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py', 'symlink_install': False, 'test_result_base': None}
+[0.159s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.159s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.159s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/Desktop/Assignment1/src/erl1_sensors/bme_gazebo_sensors' with build type 'ament_cmake'
+[0.159s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/Desktop/Assignment1/src/erl1_sensors/bme_gazebo_sensors'
+[0.160s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.161s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.161s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.162s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/Desktop/Assignment1/src/erl1' with build type 'ament_cmake'
+[0.163s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/Desktop/Assignment1/src/erl1'
+[0.163s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.163s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.164s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/Desktop/Assignment1/src/my_opencv' with build type 'ament_cmake'
+[0.164s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/Desktop/Assignment1/src/my_opencv'
+[0.165s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.165s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.167s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py' with build type 'ament_python'
+[0.167s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_opencv_py', 'ament_prefix_path')
+[0.167s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/hook/ament_prefix_path.ps1'
+[0.167s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/hook/ament_prefix_path.dsv'
+[0.167s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/hook/ament_prefix_path.sh'
+[0.168s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.168s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.172s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors -- -j8 -l8
+[0.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/build/erl1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/erl1 -- -j8 -l8
+[0.178s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/my_opencv -- -j8 -l8
+[0.320s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py'
+[0.320s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.320s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.324s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors -- -j8 -l8
+[0.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors
+[0.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/my_opencv -- -j8 -l8
+[0.335s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/my_opencv
+[0.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/build/erl1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/Desktop/Assignment1/build/erl1 -- -j8 -l8
+[0.337s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/build/erl1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/erl1
+[0.353s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bme_gazebo_sensors)
+[0.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/bme_gazebo_sensors
+[0.356s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors' for CMake module files
+[0.357s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors' for CMake config files
+[0.357s] Level 1:colcon.colcon_core.shell:create_environment_hook('bme_gazebo_sensors', 'cmake_prefix_path')
+[0.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/hook/cmake_prefix_path.ps1'
+[0.358s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/hook/cmake_prefix_path.dsv'
+[0.359s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/hook/cmake_prefix_path.sh'
+[0.359s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/bin'
+[0.359s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/lib/pkgconfig/bme_gazebo_sensors.pc'
+[0.359s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/lib/python3.12/site-packages'
+[0.359s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/bin'
+[0.360s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.ps1'
+[0.360s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.dsv'
+[0.360s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.sh'
+[0.361s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.bash'
+[0.361s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.zsh'
+[0.361s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/colcon-core/packages/bme_gazebo_sensors)
+[0.362s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bme_gazebo_sensors)
+[0.362s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors' for CMake module files
+[0.362s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors' for CMake config files
+[0.362s] Level 1:colcon.colcon_core.shell:create_environment_hook('bme_gazebo_sensors', 'cmake_prefix_path')
+[0.362s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/hook/cmake_prefix_path.ps1'
+[0.363s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/hook/cmake_prefix_path.dsv'
+[0.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/hook/cmake_prefix_path.sh'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/bin'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/lib/pkgconfig/bme_gazebo_sensors.pc'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/lib/python3.12/site-packages'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/bin'
+[0.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.ps1'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.dsv'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.sh'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.bash'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/bme_gazebo_sensors/package.zsh'
+[0.364s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/bme_gazebo_sensors/share/colcon-core/packages/bme_gazebo_sensors)
+[0.364s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(erl1)
+[0.364s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1' for CMake module files
+[0.365s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/build/erl1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/erl1
+[0.365s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1' for CMake config files
+[0.365s] Level 1:colcon.colcon_core.shell:create_environment_hook('erl1', 'cmake_prefix_path')
+[0.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/hook/cmake_prefix_path.ps1'
+[0.365s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/hook/cmake_prefix_path.dsv'
+[0.366s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/hook/cmake_prefix_path.sh'
+[0.366s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/bin'
+[0.366s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/lib/pkgconfig/erl1.pc'
+[0.366s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/lib/python3.12/site-packages'
+[0.366s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/bin'
+[0.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.ps1'
+[0.366s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.dsv'
+[0.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.sh'
+[0.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.bash'
+[0.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.zsh'
+[0.367s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/erl1/share/colcon-core/packages/erl1)
+[0.367s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(erl1)
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1' for CMake module files
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1' for CMake config files
+[0.368s] Level 1:colcon.colcon_core.shell:create_environment_hook('erl1', 'cmake_prefix_path')
+[0.368s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/hook/cmake_prefix_path.ps1'
+[0.368s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/hook/cmake_prefix_path.dsv'
+[0.368s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/hook/cmake_prefix_path.sh'
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/bin'
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/lib/pkgconfig/erl1.pc'
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/lib/python3.12/site-packages'
+[0.369s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/erl1/bin'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.ps1'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.dsv'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.sh'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.bash'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/erl1/share/erl1/package.zsh'
+[0.369s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/erl1/share/colcon-core/packages/erl1)
+[0.370s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_opencv)
+[0.370s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv' for CMake module files
+[0.370s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/build/my_opencv' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py:/home/ubuntu/Desktop/Assignment1/install/mogi_trajectory_server:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/Desktop/Assignment1/build/my_opencv
+[0.370s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv' for CMake config files
+[0.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_opencv', 'cmake_prefix_path')
+[0.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/hook/cmake_prefix_path.ps1'
+[0.371s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/hook/cmake_prefix_path.dsv'
+[0.371s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/hook/cmake_prefix_path.sh'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/lib'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/bin'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/pkgconfig/my_opencv.pc'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/python3.12/site-packages'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/bin'
+[0.371s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.ps1'
+[0.372s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.dsv'
+[0.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.sh'
+[0.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.bash'
+[0.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.zsh'
+[0.372s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/colcon-core/packages/my_opencv)
+[0.372s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_opencv)
+[0.372s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv' for CMake module files
+[0.373s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv' for CMake config files
+[0.373s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_opencv', 'cmake_prefix_path')
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/hook/cmake_prefix_path.ps1'
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/hook/cmake_prefix_path.dsv'
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/hook/cmake_prefix_path.sh'
+[0.373s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/lib'
+[0.373s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/bin'
+[0.373s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/pkgconfig/my_opencv.pc'
+[0.373s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/lib/python3.12/site-packages'
+[0.374s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv/bin'
+[0.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.ps1'
+[0.374s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.dsv'
+[0.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.sh'
+[0.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.bash'
+[0.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/my_opencv/package.zsh'
+[0.374s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/my_opencv/share/colcon-core/packages/my_opencv)
+[0.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py': PYTHONPATH=/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_opencv_py build --build-base /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build install --record /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log --single-version-externally-managed install_data
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py' for CMake module files
+[0.829s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/Desktop/Assignment1/src/my_opencv_py' returned '0': PYTHONPATH=/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_opencv_py build --build-base /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build install --record /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log --single-version-externally-managed install_data
+[0.830s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py' for CMake config files
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib'
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/bin'
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/pkgconfig/my_opencv_py.pc'
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages'
+[0.833s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_opencv_py', 'pythonpath')
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/hook/pythonpath.ps1'
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/hook/pythonpath.dsv'
+[0.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/hook/pythonpath.sh'
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/bin'
+[0.834s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_opencv_py)
+[0.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/package.ps1'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/package.dsv'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/package.sh'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/package.bash'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/my_opencv_py/package.zsh'
+[0.835s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/share/colcon-core/packages/my_opencv_py)
+[0.835s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.835s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.835s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.835s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.839s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.839s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.839s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.927s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.927s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/Desktop/Assignment1/install/local_setup.ps1'
+[0.928s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/Desktop/Assignment1/install/_local_setup_util_ps1.py'
+[0.928s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/Desktop/Assignment1/install/setup.ps1'
+[0.929s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/Desktop/Assignment1/install/local_setup.sh'
+[0.929s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/Desktop/Assignment1/install/_local_setup_util_sh.py'
+[0.929s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/Desktop/Assignment1/install/setup.sh'
+[0.930s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/Desktop/Assignment1/install/local_setup.bash'
+[0.930s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/Desktop/Assignment1/install/setup.bash'
+[0.930s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/Desktop/Assignment1/install/local_setup.zsh'
+[0.931s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/Desktop/Assignment1/install/setup.zsh'

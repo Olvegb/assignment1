@@ -1,0 +1,30 @@
+[ 28%] Built target aruco_tracker_autostart
+[ 71%] Built target aruco_opencv
+[100%] Built target aruco_tracker
+-- Install configuration: ""
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/aruco_tracker
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/aruco_tracker_autostart
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/libaruco_opencv.so
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/config
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/config/aruco_tracker.yaml
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/config/board_descriptions.yaml
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/launch
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/launch/aruco_tracker.launch.xml
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/create_board
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/lib/aruco_opencv/create_marker
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/package_run_dependencies/aruco_opencv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/parent_prefix_path/aruco_opencv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/ament_prefix_path.sh
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/path.sh
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/environment/path.dsv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.bash
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.sh
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.zsh
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/local_setup.dsv
+-- Installing: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/package.dsv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/packages/aruco_opencv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/ament_index/resource_index/rclcpp_components/aruco_opencv
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/cmake/aruco_opencvConfig.cmake
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/cmake/aruco_opencvConfig-version.cmake
+-- Up-to-date: /home/ubuntu/Desktop/Assignment1/install/aruco_opencv/share/aruco_opencv/package.xml

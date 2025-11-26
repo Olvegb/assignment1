@@ -1,0 +1,4 @@
+[console_scripts]
+ball_tracker = my_opencv_py.example_ball:main
+compressed_image_modifier = my_opencv_py.modifier_compr:main
+image_modifier = my_opencv_py.modifier:main

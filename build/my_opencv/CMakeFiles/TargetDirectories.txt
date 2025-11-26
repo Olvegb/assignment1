@@ -1,0 +1,12 @@
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/uninstall.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/my_opencv_uninstall.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/image_subscriber.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/it_subscriber.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/it_modifier.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/test.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/edit_cache.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/list_install_components.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/install.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/install/local.dir
+/home/ubuntu/Desktop/Assignment1/build/my_opencv/CMakeFiles/install/strip.dir

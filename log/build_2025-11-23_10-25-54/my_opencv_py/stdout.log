@@ -1,0 +1,24 @@
+running egg_info
+writing ../../build/my_opencv_py/my_opencv_py.egg-info/PKG-INFO
+writing dependency_links to ../../build/my_opencv_py/my_opencv_py.egg-info/dependency_links.txt
+writing entry points to ../../build/my_opencv_py/my_opencv_py.egg-info/entry_points.txt
+writing requirements to ../../build/my_opencv_py/my_opencv_py.egg-info/requires.txt
+writing top-level names to ../../build/my_opencv_py/my_opencv_py.egg-info/top_level.txt
+reading manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+writing manifest file '../../build/my_opencv_py/my_opencv_py.egg-info/SOURCES.txt'
+running build
+running build_py
+copying my_opencv_py/assignment1_tag_tracker.py -> /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py
+running install
+running install_lib
+copying /home/ubuntu/Desktop/Assignment1/build/my_opencv_py/build/lib/my_opencv_py/assignment1_tag_tracker.py -> /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py
+byte-compiling /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py/assignment1_tag_tracker.py to assignment1_tag_tracker.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/my_opencv_py/my_opencv_py.egg-info to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/python3.12/site-packages/my_opencv_py-0.0.0-py3.12.egg-info
+running install_scripts
+Installing ball_tracker script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+Installing compressed_image_modifier script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+Installing image_modifier script to /home/ubuntu/Desktop/Assignment1/install/my_opencv_py/lib/my_opencv_py
+writing list of installed files to '/home/ubuntu/Desktop/Assignment1/build/my_opencv_py/install.log'
